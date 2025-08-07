@@ -2,7 +2,7 @@
   "devDependencies": {
     "browser-sync": "^2.9.1",
     "del": "^3.0.0",
-    "eslint": "^4.11.0",
+    "eslint": "^9.32.0",
     "gulp": "^4.0.2",
     "gulp-filter": "^5.0.0",
     "gulp-htmlmin": "^3.0.0",
